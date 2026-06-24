@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Survey Form</title>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, aqua, #e0ffff);
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .card {
+      background-color: white;
+      width: 100%;
+      max-width: 600px;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      outline: none;
+      font-size: 14px;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border: 2px solid #00aaff;
+    }
+
+    .checkbox-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .checkbox-group label {
+      font-weight: normal;
+    }
+
+    textarea {
+      resize: none;
+    }
+
+    .button {
+      width: 100%;
+      padding: 12px;
+      background-color: #00aaff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .button:hover {
+      background-color: #008fcc;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Survey Form</h1>
+
+  <div class="container">
+    <div class="card">
+
+      <p style="text-align:center;">
+        Let us know how we can improve
+      </p>
+
+      <div class="form-group">
+        <label>Name *</label>
+        <input type="text" placeholder="Enter your name">
+      </div>
+
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email" placeholder="Enter your email">
+      </div>
+
+      <div class="form-group">
+        <label>Age *</label>
+        <input type="number" placeholder="Age">
+      </div>
+
+      <div class="form-group">
+        <label>Current Role</label>
+        <select>
+          <option>Select role</option>
+          <option>Student</option>
+          <option>Developer</option>
+          <option>Designer</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Would you recommend us?</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox"> Definitely</label>
+          <label><input type="checkbox"> Maybe</label>
+          <label><input type="checkbox"> Not sure</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>What do you like most?</label>
+        <select>
+          <option>Frontend</option>
+          <option>Backend</option>
+          <option>UI Design</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>What should be improved?</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox"> Frontend Projects</label>
+          <label><input type="checkbox"> Backend Projects</label>
+          <label><input type="checkbox"> Data Visualization</label>
+          <label><input type="checkbox"> Challenges</label>
+          <label><input type="checkbox"> Community</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Comments / Suggestions</label>
+        <textarea rows="4" placeholder="Write your message..."></textarea>
+      </div>
+
+      <button class="button">Submit</button>
+
+    </div>
+  </div>
+
+</body>
+</html>
